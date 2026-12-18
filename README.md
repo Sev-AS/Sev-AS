@@ -1,51 +1,44 @@
-<div align="center">
-
 # Sebastián Montoya Ochoa
 
-**RPA Developer · Power Automate · n8n · AI Automation**
+**Automation & AI Workflows Engineer · Power Platform · n8n · Azure AI · RPA**
 
-Systems Engineering student (Universidad EAN) · Aguachica, Colombia (UTC-5)
+Colombia (UTC-5 — full US business-hours overlap) · English B2+/C1 (DET 129)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-montoya-ochoa-a0b5602ba)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Sebastian.montoya.ochoa7@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open_to_Work-Remote_Full--time-brightgreen?style=flat-square)](mailto:Sebastian.montoya.ochoa7@gmail.com)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastianmontoya-rpa/)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01a3475b94e7f63d1b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sebastian.montoya.ochoa7@gmail.com)
+![Open to Work](https://img.shields.io/badge/Open_to_Work-Remote_Full--Time_%26_Contract-2ea44f?style=flat)
 
 ---
 
-## What I do
+### What I do
 
-I build automations that **fail safely and report their own errors**. Most flows are built for the happy path — mine run in production with structured error handling (Try/Catch patterns), alert the right person on Teams when something breaks, and process bulk data without losing a single row.
+I build and stabilize automations that fail safely and report their own errors. Most workflows are built for the happy path—mine are engineered for production with structured Try/Catch error handling (`Scopes` + `Configure Run After`), clear Microsoft Teams Adaptive Card alerts, Human-in-the-Loop (HITL) escalations, and bulk data validation.
 
-- **Power Automate (Cloud) at Solvo** — production environment with hundreds of flows serving hundreds of users: Try/Catch/Finally patterns, Teams notifications with Adaptive Cards, and bulk data processing between Excel and Jira. *Client work under NDA — happy to walk through the patterns and my role in an interview.*
-- **n8n + local LLMs** — WhatsApp customer-service bot for a real business, handling 70–150 conversations/day on self-hosted infrastructure (Docker + PostgreSQL).
-- **Document AI** — end-to-end pipeline with OCR, classification and routing (Azure AI Builder + Azure OpenAI), including human-in-the-loop review via Teams.
+- **Power Automate (Cloud) at Solvo Global** — Built **10+ new cloud workflows** and stabilized/maintained **60+ production flows** supporting high-volume operations: structured Try/Catch error handling, Teams Adaptive Card incident alerts, bulk Excel-to-Jira ETL pipelines, and dynamic Word/Excel/PDF generation. *(Client workflows under NDA—happy to walk through architecture patterns and failure handling in an interview.)*
+- **Applied AI & Document Processing** — End-to-end document intake, OCR extraction, structured JSON classification, and SharePoint routing (Azure AI Builder + Azure OpenAI), with Teams HITL review and live debugging of OCR/schema issues.
+- **Self-Hosted n8n & AI/RAG Workflows** — Containerized WhatsApp customer-support bot handling **70–150 daily inquiries** on self-hosted infrastructure (n8n + Docker + PostgreSQL + RAG), automating repetitive customer inquiries with human escalation for complaints, refunds, or out-of-scope questions.
 
-## Featured projects
+### Featured projects
 
 | Project | Problem → Result | Stack |
-|---|---|---|
-| Intelligent Document Pipeline | Documents arriving by email needed manual reading and routing → pipeline now classifies them, routes them to SharePoint, and escalates sensitive cases to a human via Teams | Power Automate · Azure AI Builder · Azure OpenAI |
-| WhatsApp AI Support Bot | A local business answered every customer question manually → the bot took over 70–150 conversations/day, eliminating 100% of the manual workload | n8n · Local LLMs · Docker · PostgreSQL |
-| Visitor Registration System | Site access control needed a low-cost alternative to enterprise software → functional prototype with folder-watcher orchestration  | Robot Framework · n8n · Tally.so · Docker  |
+| :--- | :--- | :--- |
+| [**Intelligent Document Pipeline**](https://github.com/Sev-AS/intelligent-document-pipeline) | Inbound operational documents required manual reading and filing → pipeline extracts text via OCR, validates JSON classification, routes routine files to SharePoint, and escalates sensitive/low-confidence cases via Teams Adaptive Cards | Power Automate · Azure AI Builder · Azure OpenAI · SharePoint · Teams |
+| [**WhatsApp AI Support Bot**](https://github.com/Sev-AS/whatsapp-ai-support-bot) | A local business answered repetitive WhatsApp questions manually → self-hosted RAG bot handles 70–150 daily inquiries, automating repetitive customer inquiries with human escalation | n8n · Local LLMs · Docker · PostgreSQL + pgvector |
+| [**Visitor Registration RPA Platform**](https://github.com/Sev-AS/piciz-rpa-automation-platform) | Legacy visitor portal lacked a public API for automated registration → end-to-end containerized RPA pipeline with concurrency locking, secret masking, and dry-run safety | Robot Framework (Playwright) · n8n · Docker · PostgreSQL · Tally · Looker Studio |
 
+### Core stack
 
+- **Automation & RPA:** Microsoft Power Platform · Power Automate (Cloud) · n8n · Robot Framework (Playwright) · Rocketbot Studio (Level 1 Certified)
+- **Applied AI:** Azure AI Builder · Azure AI Document Intelligence · Azure OpenAI · RAG Workflows · Human-in-the-Loop (HITL) · Ollama
+- **Integrations, Infra & Data:** REST APIs · Webhooks · JSON Schema Validation · Docker · PostgreSQL · SharePoint · Microsoft Teams · Jira · Practical Python scripting & SQL data workflows · Git · Scrum
 
-## Stack
+### Certifications & Credentials
 
-**Automation & RPA:** Power Automate · Power Platform · n8n · Robot Framework · UiPath
-**RPA tools (certified):** Rocketbot Studio — Level 1 Certified
-**AI:** Azure AI Builder · Azure AI Document Intelligence · Azure OpenAI · Ollama · LM Studio
-**Backend:** Python · PostgreSQL · Docker · REST APIs · Git
-**Way of working:** Scrum · Jira · AI-assisted development (Cursor, Aider)
-
-## Certifications
-
-![Rocketbot](https://img.shields.io/badge/Rocketbot-Level_1_Certified-blue) ![Scrum](https://img.shields.io/badge/Scrum-Certified-blue) ![PL-900](https://img.shields.io/badge/PL--900-In_Progress_(Nov_2026)-orange) ![English](https://img.shields.io/badge/English-B2_Certified-green)
+![Rocketbot](https://img.shields.io/badge/Rocketbot-Level_1_Certified-blue?style=flat)
+![Scrum](https://img.shields.io/badge/Scrum-Certified-blue?style=flat)
+![English](https://img.shields.io/badge/English-B2%2B%2FC1_(DET_129)-2ea44f?style=flat)
 
 ---
 
-<sub>📍 Colombia · UTC-5 · 💼 Open to full-time remote roles (RPA / Automation / AI Automation) · Available from November 16, 2026</sub>
-
-
+📍 **Colombia (UTC-5 — full US business-hours overlap)** · 💼 **Open to remote full-time & contract roles** (Junior Automation Engineer · AI Workflows Specialist · Power Platform / RPA Developer · Operations Automation Engineer)
